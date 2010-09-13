@@ -1,4 +1,3 @@
-
 Frecency is the idea of blending frequency (the amount of time you spend in a directory) with recentness (how recently you were in a directory).
 
 Currently, the algorithm is as follows:
@@ -24,6 +23,6 @@ function frecent(rank, time) {
 </code>
 </pre>
 
-These values work well for me so far, but were basically pulled out of a hat. Input or tweaks would be well appreciated.
-
 <code>z -l</code> compared to <code>z -r -l</code> will show the difference between frecent and rank only.
+
+These values work well for me so far, but were basically pulled out of a hat. Input or tweaks would be well appreciated.
