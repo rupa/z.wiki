@@ -1,3 +1,33 @@
-Besides frecency, the documentation at rupa/j explains what this thing does.
+
+h1. Read about Frecency:
 
 [[Frecency]]
+
+
+h1. Spend a lot of time cd-ing around a complex directory tree?
+
+@j@ keeps track of where you've been, and how much time you spend there. Source it into your @.bashrc@, and then you can say @z foo@ to jump to the most used directory that has the substring (actually regex) @foo@ in it, or @z foo bar@ for the directory that has both @foo@ and @bar@ ...
+
+It tab completes out of its file ($HOME/.z), and tries a case sensitive match first, then tries to match without case sensitivity.
+
+@z@ by itself (or @z --l@) displays the current list of directories being remembered.
+
+h2. FAQ
+
+h3. How come @z ..@ doesn't work like @cd ..@?
+
+@z@ is not intended as a substitute for the @cd@ command.  You should still @cd@ everywhere as you normally would.  When you want to jump somewhere you have been, then type @z substring@ to jump a directory in your often used list.  
+
+h3. Why do the options for @z@ use a double-dash @--@ instead of a single-dash @-@?
+
+It's quite possible you have directories @named-liked-this@. So we want you to be able to search for them using @-@. Directories @named--like--this@ are less likely to be laying around, and quite frankly, I'd be mad at you for having them. A reasonable way to avoid the annoyance of typing @--l@, which is the only option intended to be used by a human, is to alias something to @z --l@, eg put @alias zl='j --l'@ in your .bashrc. Alternatively, just say @z@ by itself; @z@ with no arguments is equivalent to @z --l@.
+
+h3. How do i "source" something? Why?
+
+Short answer: instead of running the script as z.sh you type @source z.sh@ or @. z.sh@ in a shell, or to make it available all the time, put a command in your @.bashrc@ that sources it, or just paste the contents of @z.sh@ directly into your @.bashrc@.
+
+Long answer: sourcing is like importing. When you run a script in a shell, it creates a subshell, runs your script, and returns to your current shell. If you @cd@ in that subshell, it won't matter to your current shell, because when your script is done running, it exits, and comes back to where you (still) are in your current shell. What we want in this case is to have the function and commands in our script defined in our current shell. Sourcing - rather than executing - the file does exactly that.
+
+h2. Editor Integration
+
+@z@ is such a good idea I want it everywhere!  Coming soon: @z.el@ provides emacs with its own version of @z@.  It uses @z.sh@'s directory list to jump to a directory.  
