@@ -1,1 +1,3 @@
+Besides frecency, the documentation at rupa/j explains what this thing does.
+
 [[Frecency]]
