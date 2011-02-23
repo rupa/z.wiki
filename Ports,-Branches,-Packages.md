@@ -4,6 +4,6 @@ Fish [[https://github.com/sjl/z-fish]]
 
 Other (older) versions by rupa
 
-j2 [[https://github.com/rupa/j2]]
+j2 [[https://github.com/rupa/j2]] - python version, for experimentation
 
-j [[https://github.com/rupa/j]]
+j [[https://github.com/rupa/j]] - original version, not as nice as z but kept around in case people still use it.
