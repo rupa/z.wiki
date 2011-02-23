@@ -6,4 +6,4 @@ Other (older) versions by rupa
 
 j2 [[https://github.com/rupa/j2]]
 
-j [[[https://github.com/rupa/j]]
+j [[https://github.com/rupa/j]]
