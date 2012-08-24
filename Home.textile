@@ -22,6 +22,15 @@ Short answer: instead of running the script as z.sh you type @source z.sh@ or @.
 
 Long answer: sourcing is like importing. When you run a script in a shell, it creates a subshell, runs your script, and returns to your current shell. If you @cd@ in that subshell, it won't matter to your current shell, because when your script is done running, it exits, and comes back to where you (still) are in your current shell. What we want in this case is to have the function and commands in our script defined in our current shell. Sourcing - rather than executing - the file does exactly that. 
 
+h3. It's not working on OSX. I put stuff but nothing happens?
+
+By default, OSX doesn't source @~/.bashrc@. It will, however, source @~/.bash_profile@. One solution is to follow the install instruction, but use @~/bash_profile@ instead of @~/bashrc@. Another solution, which the author uses, is to source @~/.bashrc@ from @~/.bash_profile@:
+<pre><code>
+~$ cat .bash_profile
+[ -f "$HOME/.bashrc ] && . $HOME/.bashrc
+~$
+</code></pre>
+
 h2. Read about Frecency:
 
 [[Frecency]]
