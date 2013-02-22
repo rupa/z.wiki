@@ -33,7 +33,7 @@ By default, OSX doesn't source @~/.bashrc@. It will, however, source @~/.bash_pr
 
 h3. Tab completion isn't working in zsh
 
-Zsh has a lot of completion configuration options, some of which don't play well with `z`. Before opening an issue, please try with your `~/.zshrc` moved out of the way, if it works then, you can look at your configuration a bit more. In particular, the `completealiases` option is known to break tab completion (see issue #72).
+Zsh has a lot of completion configuration options, some of which don't play well with @z@. Before opening an issue, please try with your @~/.zshrc@ moved out of the way, if it works then, you can look at your configuration a bit more. In particular, the @completealiases@ option is known to break tab completion (see issue #72).
 
 h2. Read about Frecency:
 
