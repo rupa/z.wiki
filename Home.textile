@@ -35,7 +35,7 @@ h3. It's not working on Windows/cygwin. Sourcing z.sh gives weird errors
 
 After sourcing z.sh, I get the following errors:
 
-<code><pre>
+<pre><code>
 $ source ~/bin/z.sh
 bash: $'\r': command not found
 bash: $'\r': command not found
@@ -44,7 +44,7 @@ bash: $'}\r': command not found
 bash: $'\r': command not found
 bash: /home/THLHE/bin/z.sh: line 30: syntax error near unexpected token `$'{\r''
 'ash: /home/THLHE/bin/z.sh: line 30: `_z() {
-</pre></code>
+</code></pre>
 
 You probably cloned the z.sh repository with git, which then used Windows-style line endings (@\r\n@). Download the script directly with a web browser instead.
 
