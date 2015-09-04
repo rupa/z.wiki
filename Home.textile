@@ -46,7 +46,7 @@ bash: /home/THLHE/bin/z.sh: line 30: syntax error near unexpected token `$'{\r''
 'ash: /home/THLHE/bin/z.sh: line 30: `_z() {
 </pre></code>
 
-You probably cloned the z.sh repository with git, which then used Windows-style line endings (\r\n). Download the script directly with a web browser instead.
+You probably cloned the z.sh repository with git, which then used Windows-style line endings (@\r\n@). Download the script directly with a web browser instead.
 
 h3. Tab completion isn't working in zsh
 
