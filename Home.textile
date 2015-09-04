@@ -31,6 +31,23 @@ By default, OSX doesn't source @~/.bashrc@. It will, however, source @~/.bash_pr
 ~$
 </code></pre>
 
+h3. It's not working on Windows/cygwin. Sourcing z.sh gives weird errors
+
+After sourcing z.sh, I get the following errors:
+
+<code><pre>
+$ source ~/bin/z.sh
+bash: $'\r': command not found
+bash: $'\r': command not found
+ERROR: z.sh's datafile (/home/THLHE/.z) is a directory.
+bash: $'}\r': command not found
+bash: $'\r': command not found
+bash: /home/THLHE/bin/z.sh: line 30: syntax error near unexpected token `$'{\r''
+'ash: /home/THLHE/bin/z.sh: line 30: `_z() {
+</pre></code>
+
+You probably cloned the z.sh repository with git, which then used Windows-style line endings (\r\n). Download the script directly with a web browser instead.
+
 h3. Tab completion isn't working in zsh
 
 Zsh has a lot of completion configuration options, some of which don't play well with @z@. Before opening an issue, please try with your @~/.zshrc@ moved out of the way, if it works then, you can look at your configuration a bit more. In particular, the @completealiases@ option is known to break tab completion (see issue #72).
