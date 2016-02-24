@@ -13,6 +13,7 @@ the code:
 
 <pre>
 <code>
+t=$(date +%s) # timestamp
 function frecent(rank, time) {
     dx = t-time
     if( dx < 3600 ) return rank*4
