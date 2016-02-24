@@ -26,4 +26,4 @@ function frecent(rank, time) {
 
 <code>z -l</code> compared to <code>z -r -l</code> will show the difference between frecent and rank only.
 
-These values work well for me so far, but were basically pulled out of a hat. Input or tweaks would be well appreciated.
+These values work well for me so far, but were basically pulled out of a hat. Input or tweaks would be well appreciated. It would be great if it could be a continuous function.
