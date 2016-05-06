@@ -24,7 +24,7 @@ Long answer: sourcing is like importing. When you run a script in a shell, it cr
 
 h3. It's not working on OSX. I put stuff but nothing happens?
 
-By default, OSX doesn't source @~/.bashrc@. It will, however, source @~/.bash_profile@. One solution is to follow the install instruction, but use @~/bash_profile@ instead of @~/bashrc@. Another solution, which the author uses, is to source @~/.bashrc@ from @~/.bash_profile@:
+By default, OSX doesn't source @~/.bashrc@. It will, however, source @~/.bash_profile@. One solution is to follow the install instruction, but use @~/.bash_profile@ instead of @~/.bashrc@. Another solution, which the author uses, is to source @~/.bashrc@ from @~/.bash_profile@:
 <pre><code>
 ~$ cat .bash_profile
 [ -f "$HOME/.bashrc" ] && . $HOME/.bashrc
