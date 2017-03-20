@@ -2,6 +2,8 @@ AUR [[http://aur.archlinux.org/packages.php?ID=46675]]
 
 Fish [[https://github.com/sjl/z-fish]]
 
+fz [[https://github.com/changyuheng/fz]]
+
 Powershell [[https://github.com/manojlds/posz]]
 
 Other (older) versions by rupa
