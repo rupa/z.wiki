@@ -1,6 +1,9 @@
 AUR [[http://aur.archlinux.org/packages.php?ID=46675]]
 
-Fish [[https://github.com/sjl/z-fish]]
+Fish
+
+- [[https://github.com/sjl/z-fish]]
+- [[https://github.com/jethrokuan/z]]
 
 fz [[https://github.com/changyuheng/fz]]
 
