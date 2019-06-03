@@ -10,3 +10,6 @@ fz [[https://github.com/changyuheng/fz]]
 Lua [[https://github.com/skywind3000/z.lua]]
 
 Powershell [[https://github.com/manojlds/posz]]
+
+ZSH
+[[https://github.com/agkozak/zsh-z]]
