@@ -1,0 +1,1 @@
+[Install fuzzyfinders.sh](https://github.com/konfekt/fuzzyfinders.sh#toc0), `z` and a fuzzyfinder (such as `skim`, `fzf`, `peco` or `fzy`) to fuzzy find all directories in the current work dir, listing those directories recently changed to first.
