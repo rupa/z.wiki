@@ -4,7 +4,7 @@
 
 # Ports
 
-- [agkozak/zsh-z](https://github.com/agkozak/zsh-z)
+- [agkozak/zsh-z](https://github.com/agkozak/zsh-z): zsh
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide): bash, elvish, fish, nushell, powershell, xonsh, zsh, all POSIX shells
 - [jethrokuan/z](https://github.com/jethrokuan/z): fish
 - [manojlds/posz](https://github.com/manojlds/posz): powershell
