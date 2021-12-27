@@ -7,7 +7,7 @@
 - [agkozak/zsh-z](https://github.com/agkozak/zsh-z)
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide): bash, elvish, fish, nushell, powershell, xonsh, zsh, all POSIX shells
 - [jethrokuan/z](https://github.com/jethrokuan/z): fish
-- [manojlds](https://github.com/manojlds/posz): powershell
+- [manojlds/posz](https://github.com/manojlds/posz): powershell
 - [sjl/z-fish](https://github.com/sjl/z-fish): fish
 - [skywind3000/z.lua](https://github.com/skywind3000/z.lua): bash, cmd, fish, powershell, zsh, all POSIX shells
 - [wting/autojump](https://github.com/wting/autojump): bash, cmd, fish, tcsh, zsh
